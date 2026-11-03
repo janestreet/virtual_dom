@@ -26,7 +26,7 @@ module Token = struct
     | Comment
     | Eof
     | Error
-  [@@deriving sexp, compare ~localize, equal ~localize]
+  [@@deriving sexp, compare, equal]
 end
 
 type t =

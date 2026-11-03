@@ -196,7 +196,7 @@ module Opinionated = struct
   module Html5_history = T
 
   module type Uri_routing = sig
-    type t [@@deriving equal, sexp_of]
+    type t [@@deriving equal]
 
     val parse : Uri.t -> (t, [ `Not_found ]) Result.t
     val to_path_and_query : t -> Uri.t

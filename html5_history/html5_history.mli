@@ -99,7 +99,7 @@ module Opinionated : sig
 
         It's up to you whether or not you include a constructor for your static files, or
         have your server serve them up before it considers [Uri_routing.parse]. *)
-    type t [@@deriving equal, sexp_of]
+    type t [@@deriving equal]
 
     (** [parse] should probably inspect only the [path] and maybe the [query]. *)
     val parse : Uri.t -> (t, [ `Not_found ]) Result.t

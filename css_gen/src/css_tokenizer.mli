@@ -42,7 +42,7 @@ module Token : sig
     | Comment
     | Eof
     | Error
-  [@@deriving sexp, equal ~localize]
+  [@@deriving sexp, equal]
 end
 
 val current : t -> Token.t
